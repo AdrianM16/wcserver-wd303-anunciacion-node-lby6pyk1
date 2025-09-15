@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>POST Method Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>POST Method Example</h2>
+      <form action="/process_post" method="POST">
+        <label>First Name:</label>
+        <input type="text" name="first_name" required />
+
+        <label>Last Name:</label>
+        <input type="text" name="last_name" required />
+
+        <label>Email:</label>
+        <input type="email" name="email" required />
+
+        <label>Gender:</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Male" /> Male</label>
+          <label
+            ><input type="radio" name="gender" value="Female" /> Female</label
+          >
+        </div>
+
+        <label>Hobbies:</label>
+        <div class="checkbox-group">
+          <label
+            ><input type="checkbox" name="hobbies" value="Reading" />
+            Reading</label
+          >
+          <label
+            ><input type="checkbox" name="hobbies" value="Sports" />
+            Sports</label
+          >
+          <label
+            ><input type="checkbox" name="hobbies" value="Music" /> Music</label
+          >
+        </div>
+
+        <label>Country:</label>
+        <select name="country">
+          <option value="Philippines">Philippines</option>
+          <option value="Japan">Japan</option>
+          <option value="USA">USA</option>
+        </select>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
